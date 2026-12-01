@@ -5,6 +5,14 @@
         <description>Most recent Shiftover updates</description>
         <language>en</language>
         <item>
+            <title>Version 0.6.40</title>
+            <pubDate>Tue, 01 Dec 2026 22:21:42 +0000</pubDate>
+            <sparkle:version>1011</sparkle:version>
+            <sparkle:shortVersionString>0.6.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/shiftover-app/releases/releases/download/v0.6.40/Shiftover-0.6.40.dmg" length="27477601" type="application/octet-stream" sparkle:edSignature="rDUMIM1OZ6YDEH/oCs44mZptgWNybdEsuFMSa5f7CeXam+XsgB7raN6JR5pPUiGjcX6XqJ6FvrYuFYnbCqA4DQ==" />
+        </item>
+        <item>
             <title>Version 0.6.39</title>
             <pubDate>Tue, 01 Dec 2026 21:38:23 +0000</pubDate>
             <sparkle:version>1009</sparkle:version>
